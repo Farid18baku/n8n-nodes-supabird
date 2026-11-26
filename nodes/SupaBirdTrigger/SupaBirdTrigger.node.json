@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-supabird.supaBirdTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/Farid18baku/n8n-nodes-supabird#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/Farid18baku/n8n-nodes-supabird#readme"
+			}
+		]
+	}
+}
