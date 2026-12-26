@@ -49,7 +49,7 @@ You can limit it to one social set. The trigger remembers the ids it has already
 
 ## Credentials
 
-You need a SupaBird account on a Pro or trial plan.
+You need a SupaBird account. SupaBird is a paid app with a free trial; there is no free plan.
 
 1. In SupaBird open **Profile → API & Apps** ([direct link](https://x.supabird.io/dashboard?tab=account&view=api)).
 2. Create an API key. It is shown once, so copy it.

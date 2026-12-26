@@ -23,7 +23,7 @@ export class SupaBirdApi implements ICredentialType {
 			required: true,
 			default: '',
 			description:
-				'Create a key in SupaBird: Profile → API & Apps (https://x.supabird.io/dashboard?tab=account&view=api). Needs a Pro or trial plan.',
+				'Create a key in SupaBird: Profile → API & Apps (https://x.supabird.io/dashboard?tab=account&view=api). Needs a paid SupaBird account (free trial).',
 		},
 	];
 
